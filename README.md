@@ -28,7 +28,7 @@
 
 Follow these quick setup steps to preview or run the SAAP e-commerce interface locally on your computer. 
 **1. Repository Setup**
-git clone https://alibhai171716-stack.github.io/Smart-appliances-and-accessories-platform/ cd saap-electronics-store 
+git clone (https://i53mohammadali.github.io/Smart-appliances-and-accessories-platform/) cd saap-electronics-store 
 **2. Execution Architecture**
 
 Since this project is engineered using vanilla web technologies, no heavy bundle dependencies or external compilers are required: Simply double-click 
